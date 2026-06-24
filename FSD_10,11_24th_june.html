@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Portal</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#c4e3ae;
+        }
+
+        .container{
+            width:450px;
+            margin:50px auto;
+            background:rgb(175, 222, 142);
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px rgb(211, 211, 211);
+        }
+
+        h2{
+            text-align:center;
+            color:#333;
+        }
+
+        input,select{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            margin-bottom:15px;
+            border:1px solid #1ca023;
+            border-radius:5px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#28a745;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#a8cab0;
+        }
+
+        #message{
+            margin-top:15px;
+            text-align:center;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Job Application Form💼🎓</h2>
+
+    <input type="text"
+           id="name"
+           placeholder="Full Name">
+
+    <input type="email"
+           id="email"
+           placeholder="Email Address">
+
+    <input type="tel"
+           id="phone"
+           placeholder="Phone Number">
+
+    <select id="position">
+        <option value="">Select Position</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Data Analyst</option>
+        <option>UI/UX Designer</option>
+    </select>
+
+    <input type="number"
+           id="experience"
+           placeholder="Years of Experience">
+
+    <button id="applyBtn">Apply Now</button>
+
+    <p id="message"></p>
+
+</div>
+
+<script>
+
+document.getElementById("applyBtn").addEventListener("click", function(){
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let position = document.getElementById("position").value;
+    let experience = document.getElementById("experience").value;
+
+    if(name.trim()=="" ||email.trim()=="" ||phone.trim()=="" ||position=="" ||experience=="")
+    {
+        document.getElementById("message").innerHTML ="❌ Please fill all fields";
+    }
+    else
+    {
+        document.getElementById("message").innerHTML ="✅ Application Submitted Successfully";
+    }
+
+});
+
+</script>
+
+</body>
+</html>
